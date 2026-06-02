@@ -11,8 +11,10 @@ _pycache_/
 *.pyc
 *.pyo
 
-# Generated agent output
-data/
+# Root-level data/ created when agents ran from wrong working directory
+/data/
+
+# Generated agent output inside job_hunt_assistant/data/ (keep sample_resume.txt)
 job_hunt_assistant/data/report.md
 job_hunt_assistant/data/resume_agent_output.txt
 job_hunt_assistant/data/applications_log.csv

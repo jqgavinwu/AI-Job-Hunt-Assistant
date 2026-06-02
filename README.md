@@ -1,3 +1,14 @@
+---
+title: AI Job Hunt Assistant
+emoji: 💼
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: 1.58.0
+app_file: job_hunt_assistant/streamlit_app.py
+pinned: false
+---
+
 # AI Job Hunt Assistant
 
 A Streamlit web app that uses a multi-agent AI pipeline to help you apply for federal government jobs. It searches [USAJobs](https://www.usajobs.gov/), analyzes job postings, tailors your resume, and drafts outreach messages — all from one interface.

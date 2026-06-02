@@ -1,4 +1,15 @@
 import os
+import sys
+
+# Ensure flat imports and relative paths (data/) work regardless of launch directory
+_here = os.path.dirname(os.path.abspath(__file__))
+if _here not in sys.path:
+    sys.path.insert(0, _here)
+os.chdir(_here)
+
+# Ensure the data output directory exists
+os.makedirs(os.path.join(_here, "data", "cover_letters"), exist_ok=True)
+
 import streamlit as st
 from usajobs_api import fetch_usajobs
 from orchestrator import run_pipeline
